@@ -13,4 +13,4 @@
 
 # UI
 **MAIN MENU**
-![MAIN_MENU_UI_V1](https://github.com/user-attachments/assets/fe23fcb9-420e-48d9-9a16-66b334f96a3e)
+![IMG_0188](https://github.com/user-attachments/assets/b727428a-cd33-4f48-93c3-1fb4901ce563)
