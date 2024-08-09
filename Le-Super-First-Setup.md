@@ -1,5 +1,3 @@
-Welcome to the LeSuperGit wiki! 
-
 # Requirements
 
 * Github Desktop : https://desktop.github.com/download/
