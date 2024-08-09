@@ -12,9 +12,5 @@
 * Ranking global (mmr En fonction du nombre de participants)
 
 # UI
-**MAIN MENU **
+**MAIN MENU**
 ![MAIN_MENU_UI_V1](https://github.com/user-attachments/assets/fe23fcb9-420e-48d9-9a16-66b334f96a3e)
-**PROFIL MENU **
-(WIP)
-**LEADERBOARD MENU**
-(WIP)
